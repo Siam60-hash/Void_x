@@ -1,0 +1,6 @@
+{
+  "name": "VOID_X — Graphic Design & 3D Art Direction",
+  "description": "Immersive full-scroll 3D graphic design exhibition and portfolio for VOID_X. Create beyond limits.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
